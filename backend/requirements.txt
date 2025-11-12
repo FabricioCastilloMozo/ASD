@@ -1,0 +1,7 @@
+django>=4.2
+djangorestframework
+djangorestframework-simplejwt
+python-dotenv
+pymongo
+firebase-admin  # opcional: solo para migración desde Firebase
+gunicorn
